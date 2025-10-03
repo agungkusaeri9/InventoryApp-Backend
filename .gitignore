@@ -1,0 +1,43 @@
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Build results
+bin/
+obj/
+out/
+Debug/
+Release/
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# Dotnet tools
+.dotnet/
+*.dotnet*
+
+# Rider / Resharper
+.idea/
+*.DotSettings.user
+
+# EF Core
+Migrations/
+*.db
+*.sqlite
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Secrets
+secrets.json
+appsettings.Development.json
